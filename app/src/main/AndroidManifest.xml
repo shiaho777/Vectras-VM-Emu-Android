@@ -217,7 +217,7 @@
             android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout" />
         <activity
             android:name=".DataExplorerActivity"
-            android:exported="true"
+            android:exported="false"
             android:label="Data Explorer" />
         <activity
             android:name=".creator.SetArchActivity"
